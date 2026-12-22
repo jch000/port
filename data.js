@@ -1,5 +1,3 @@
-// 사이트 내용은 이 파일만 고치면 됩니다. 지금은 이름을 빼고 모두 예시입니다.
-// 이 파일은 누구나 볼 수 있으니 비밀번호, API 키, 토큰은 절대 적지 마세요.
 const DATA = {
   profile: {
     name: '장채희',
@@ -14,11 +12,9 @@ const DATA = {
     resume: 'assets/resume.pdf',
   },
 
-  // 각 목록은 최신순으로 적어 주세요. 개수는 자동으로 표시됩니다.
   experience: [
     {
       title: '자격증',
-      open: true, // 처음부터 열려 있는 칸
       items: [
         { date: '2026.12', name: 'SQLD', sub: '한국데이터산업진흥원' },
         { date: '2026.08', name: 'ADsP', sub: '한국데이터산업진흥원' },
@@ -40,7 +36,6 @@ const DATA = {
     },
   ],
 
-  // image, github, site는 비워 두거나 지워도 됩니다. 링크가 없으면 버튼이 숨겨집니다.
   projects: [
     { name: '포트폴리오 사이트', meta: '2026.12 · 개인', text: '데스크톱 창 모양으로 구성한 개인 포트폴리오 사이트입니다.', tech: 'HTML, CSS, JavaScript', image: '', github: 'https://github.com/jch000/port', site: '' },
     { name: '오늘의 식단', meta: '2025.09 – 2025.11 · 팀 3명, 프론트엔드', text: '교내 식당 메뉴를 한곳에서 확인하고 즐겨찾는 메뉴의 알림을 받는 웹 서비스입니다.', tech: 'React, TypeScript', image: '', github: 'https://github.com', site: 'https://example.com' },
