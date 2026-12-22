@@ -1,0 +1,16 @@
+# 비밀 값은 올리지 않기
+.env
+.env.*
+*.pem
+*.key
+*.p12
+*.pfx
+id_rsa*
+id_ed25519*
+credentials*.json
+secrets*
+serviceAccount*.json
+
+node_modules/
+.DS_Store
+Thumbs.db
