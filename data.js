@@ -4,12 +4,12 @@ const DATA = {
   profile: {
     name: '장채희',
     nameEn: 'Jang ChaeHui',
-    role: 'Frontend Developer',
-    photo: '', // 예: 'assets/profile.jpg' (비워 두면 빈 칸이 보입니다)
+    role: 'Developer',
+    photo: 'assets/profile.png',
     intro: ['사용하기 편한 화면을 만드는 개발자입니다.', '작은 불편을 발견하고 끝까지 고치는 일을 좋아합니다.'],
-    experience: ['○○소프트 프론트엔드 인턴 · 2025.07 – 2025.08', '교내 개발 동아리 운영진 · 2024.03 – 2025.02'],
-    education: ['○○대학교 · ○○학과', '2022.03 – 2026.02'],
-    email: 'hello@example.com',
+    experience: ['학과 학생회 임원진 · 2026.03 – 2026.12', '교내 중앙 프로그래밍 동아리원 · 2026.03 – 2026.12'],
+    education: ['한양대학교 · 정보시스템학과'],
+    email: 'jangchaeh@gmail.com',
     github: 'https://github.com/jch000',
     resume: 'assets/resume.pdf',
   },
