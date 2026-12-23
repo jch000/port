@@ -18,7 +18,7 @@ const DATA = {
       items: [
         { date: '2026.12', name: 'SQLD', sub: '한국데이터산업진흥원' },
         { date: '2026.08', name: 'ADsP', sub: '한국데이터산업진흥원' },
-        { date: '2019.10', name' '그래픽기술자격 GTQ', sub: '한국생산성본부' },
+        { date: '2019.10', name: '그래픽기술자격 GTQ', sub: '한국생산성본부' },
         { date: '2019.03', name: '정보기술자격 ITQ', sub: '한국생산성본부' },
       ],
     },
