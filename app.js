@@ -43,8 +43,8 @@ const views = {
   },
 
   experience: () => `
-    <div class="eyebrow">EXPERIENCE</div>
-    <h1>경험</h1>
+    <div class="eyebrow">경험</div>
+    <h1>EXPERIENCE</h1>
     ${DATA.experience.map((group) => `
       <details${group.open ? ' open' : ''}>
         <summary>
@@ -64,8 +64,8 @@ const views = {
       </details>`).join('')}`,
 
   projects: () => `
-    <div class="eyebrow">PROJECTS</div>
-    <h1>프로젝트</h1>
+    <div class="eyebrow">프로젝트</div>
+    <h1>PROJECTS</h1>
     <ul class="cards">${DATA.projects.map((p) => `
       <li>
         ${picture(p.image, `${p.name} 화면`, 'shot')}
