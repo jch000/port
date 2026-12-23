@@ -14,7 +14,7 @@ const DATA = {
 
   experience: [
     {
-      title: '자격증',
+      title: 'Certification',
       items: [
         { date: '2026.12', name: 'SQLD', sub: '한국데이터산업진흥원' },
         { date: '2026.08', name: 'ADsP', sub: '한국데이터산업진흥원' },
@@ -23,13 +23,13 @@ const DATA = {
       ],
     },
     {
-      title: '인턴',
+      title: 'Internship',
       items: [
         { date: '2025.07 – 2025.08', name: '○○소프트', sub: '프론트엔드 인턴', text: '사내 관리자 화면을 개선하고 공통 버튼과 입력창 컴포넌트를 정리했습니다.' },
       ],
     },
     {
-      title: '활동',
+      title: 'Activity',
       items: [
         { date: '2026.03 – 2026.12', name: '정보시스템학과 학생회', sub: '홍보국원', text: '홍보 콘텐츠 기획 및 제작을 통해 주요 행사와 활동 홍보물 제작을 담당하였습니다.' },
         { date: '2026.07', name: 'FORIF 26-1 해커톤', text: '아이디어톤 3등' },
@@ -37,11 +37,11 @@ const DATA = {
       ],
     },
     {
-      title: '능력',
+      title: 'Stack',
       items: [
-        { name: 'C' },
-        { name: 'C++' },
-        { name: 'PYTHON' }
+        { date: 'Language', name: 'C' },
+        { date: 'Language', name: 'C++' },
+        { date: 'Language', name: 'PYTHON' }
       ],
     },
   ],
