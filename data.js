@@ -3,7 +3,7 @@ const DATA = {
     name: '장채희',
     nameEn: 'Jang ChaeHui',
     role: 'Developer',
-    photo: 'assets/profile.png',
+    photo: '',
     intro: ['사용하기 편한 화면을 만드는 개발자입니다.', '작은 불편을 발견하고 끝까지 고치는 일을 좋아합니다.'],
     experience: ['학과 학생회 구성원 · 2026.03 – 2026.12', '교내 2026 공림픽 기획단 · 2026.07 – 2026.10'],
     education: ['한양대학교 · 정보시스템학과'],

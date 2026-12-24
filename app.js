@@ -26,7 +26,7 @@ const views = {
           <div class="name-en">${esc(p.nameEn)}</div>
           <div class="role">${esc(p.role)}</div>
         </div>
-        ${picture(p.photo, '프로필 사진', 'photo')}
+        ${p.photo ? picture(p.photo, '프로필 사진', 'photo') : ''}
       </div>
       <p class="intro">${lines(p.intro)}</p>
       <dl>

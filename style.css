@@ -43,7 +43,6 @@ main { padding: 40px clamp(20px, 4vw, 44px); }
 .name-en { margin-top: 4px; font-size: 21px; font-weight: 500; }
 .role { margin-top: 10px; font: 16px var(--mono); color: var(--muted); }
 .photo { width: 120px; height: 150px; object-fit: cover; }
-.photo.empty { border: 1px dashed #aaa89f; }
 .intro { margin: 28px 0; font-size: 16px; line-height: 1.75; color: var(--body); }
 dl { margin: 0; padding: 26px 0; border-top: 1px solid var(--line); display: grid; gap: 16px; }
 dl > div { display: flex; flex-wrap: wrap; gap: 4px 20px; }
