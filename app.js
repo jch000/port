@@ -91,13 +91,7 @@ document.body.insertAdjacentHTML('afterbegin', `
       <main>${views[page.id]()}</main>
       <div class="statusbar"><span>Ready</span><span>Portfolio · 2026</span></div>
     </div>
-  </div>
-  <nav class="taskbar" aria-label="작업 표시줄">${links()}<time id="clock"></time></nav>`);
-
-const clock = document.getElementById('clock');
-const tick = () => { clock.textContent = new Date().toTimeString().slice(0, 5); };
-tick();
-setInterval(tick, 1000);
+  </div>`);
 
 const copy = document.getElementById('copy');
 copy?.addEventListener('click', async () => {
