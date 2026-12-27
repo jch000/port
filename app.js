@@ -1,7 +1,7 @@
 const PAGES = [
-  { id: 'home', href: 'index.html', label: '홈', title: 'About Me' },
-  { id: 'experience', href: 'experience.html', label: '경험', title: 'Experience' },
-  { id: 'projects', href: 'projects.html', label: '프로젝트', title: 'Projects' },
+  { id: 'home', href: 'index.html', label: 'Home', title: 'About Me' },
+  { id: 'experience', href: 'experience.html', label: 'Experience', title: 'Experience' },
+  { id: 'projects', href: 'projects.html', label: 'Projects', title: 'Projects' },
 ];
 const page = PAGES.find((p) => p.id === document.body.dataset.page);
 
