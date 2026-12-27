@@ -30,7 +30,6 @@ const views = {
       </div>
       <p class="intro">${lines(p.intro)}</p>
       <dl>
-        ${row('EXPERIENCE', lines(p.experience))}
         ${row('EDUCATION', lines(p.education))}
         ${row('EMAIL', `${esc(p.email)} <button type="button" id="copy" aria-live="polite">복사</button>`)}
         ${row('GITHUB', newTab(p.github, p.github.replace('https://', '')))}
