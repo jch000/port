@@ -46,7 +46,7 @@ const views = {
     <div class="eyebrow">경험</div>
     <h1>EXPERIENCE</h1>
     ${DATA.experience.map((group) => `
-      <details${group.open ? ' open' : ''}>
+      <details open>
         <summary>
           <h2>${esc(group.title)}</h2><span class="count">${group.items.length}개</span>
           <svg aria-hidden="true" width="16" height="16" viewBox="0 0 16 16"><path d="M3 6l5 5 5-5"/></svg>
